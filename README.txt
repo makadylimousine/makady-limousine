@@ -1,15 +1,24 @@
-# Makady Limousine Website — V3
+Makady Limousine website starter
+=================================
 
-## What's included
-- Responsive Arabic/English one-page website.
-- Black and gold luxury visual identity with an illustrative car wordmark.
-- Services, company information, fleet, destinations, Google reviews section, and booking form.
-- Booking form prepares a WhatsApp message to +20 100 567 2385.
-- Google review link: https://g.page/r/CfX-KdI_Pab0EBI/review
-- Google Maps profile: https://maps.app.goo.gl/8kshZeFcomEGXgBr7?g_st=ac
+Files:
+- index.html: complete responsive bilingual website (HTML, CSS and JavaScript in one file).
 
-## Important about Google reviews
-The Google section currently contains links to the business profile and review form. The stars are decorative and are NOT a live Google rating. Live Google ratings/review excerpts have not been connected because Google Maps Platform billing verification was unavailable.
+How to preview:
+1. Extract the ZIP.
+2. Open index.html in Chrome, Edge, Safari or Firefox.
+3. Internet is needed for the remote photo URLs.
 
-## Publish
-Upload `index.html` to your hosting provider or a GitHub repository and enable GitHub Pages.
+How to edit:
+- Open index.html in VS Code or any text editor.
+- WhatsApp number is in the `phoneNumber` variable and in the `wa.me` links.
+- Facebook URL appears in the contact section.
+- Text content is in the HTML data-ar / data-en attributes.
+- Vehicle photos are the image URLs in the fleet section.
+- The booking form opens WhatsApp with the submitted trip details.
+
+Important:
+- This is a front-end website starter. The booking request is sent to WhatsApp; there is no database or admin dashboard.
+- Review cards are placeholders, not real customer testimonials or a real average rating.
+- Replace the illustrative car logo SVG with the official brand logo if/when supplied.
+- Replace stock photo URLs with licensed company photos before publishing.
