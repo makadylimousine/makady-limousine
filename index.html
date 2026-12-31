@@ -1,131 +1,231 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#07182c">
-<title>Makady Limousine | مكادي ليموزين</title>
-<meta name="description" content="مكادي ليموزين لخدمات النقل الخاص والليموزين والرحلات في مصر.">
-<style>
-:root{--navy:#07182c;--gold:#d8ad58;--white:#f7f7f5}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Tahoma,Arial,sans-serif;background:#081421;color:var(--white);line-height:1.8}
-a{text-decoration:none;color:inherit}
-header{padding:12px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:rgba(5,17,31,.97);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(216,173,88,.35)}
-.brand{display:flex;align-items:center;gap:12px}
-.brand img{width:72px;height:72px;object-fit:contain;border-radius:50%}
-.brand span{font-size:20px;letter-spacing:1px;color:var(--gold);font-weight:bold}
-nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-nav a{font-size:14px;color:#eee}
-nav a:hover{color:var(--gold)}
-.btn{display:inline-block;background:var(--gold);color:#081421;padding:11px 22px;border-radius:5px;font-weight:bold;transition:.2s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.hero{min-height:590px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(3,12,23,.92),rgba(3,12,23,.52)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-content{max-width:650px}
-.hero h1{font-size:clamp(36px,6vw,64px);color:var(--gold);line-height:1.35}
-.hero p{font-size:19px;margin:20px 0 28px;color:#f0f0f0}
-section{padding:72px 8%}
-.section-title{text-align:center;color:var(--gold);font-size:30px;margin-bottom:30px}
-.about{text-align:center;max-width:850px;margin:auto;color:#d0d5dc;font-size:17px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.service{background:#10243a;padding:25px;border:1px solid rgba(216,173,88,.25);border-radius:9px;text-align:center}
-.service span{font-size:34px}
-.service h3{color:var(--gold);margin:10px 0}
-.service p{color:#cbd2da}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.gallery img{width:100%;height:210px;object-fit:cover;border-radius:8px;border:1px solid #34465a}
-.facebook{background:#10243a;text-align:center;border:1px solid rgba(216,173,88,.3);border-radius:10px;padding:35px;max-width:750px;margin:auto}
-.facebook h3{color:var(--gold);font-size:25px}
-.facebook p{color:#d0d5dc;margin:12px 0 20px}
-.contact{text-align:center;background:#10243a}
-.contact p{margin:10px;color:#e0e4e8}
-.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
-footer{text-align:center;padding:25px;background:#040c15;color:#aaa;border-top:1px solid rgba(216,173,88,.25)}
-footer img{width:85px;height:85px;object-fit:contain;border-radius:50%;margin-bottom:8px}
-footer strong{display:block;color:var(--gold);letter-spacing:1px}
-@media(max-width:760px){
- header{flex-direction:column;padding:10px 4%}
- .brand img{width:60px;height:60px}
- nav{justify-content:center;gap:12px}
- nav a{font-size:13px}
- .hero{min-height:500px;padding:65px 7%}
- section{padding:55px 6%}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Makady Limousine - رحلات ليموزين فاخرة، استقبال مطارات، انتقالات بين المحافظات ورحلات VIP في مصر.">
+  <title>Makady Limousine | رحلتك تبدأ بالفخامة</title>
+  <style>
+    :root{--bg:#08090c;--panel:#111318;--gold:#d7a64e;--gold2:#f3ca78;--white:#f7f4ee;--muted:#b9b4aa;--line:rgba(215,166,78,.32);--green:#20b95a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none} button,input,select,textarea{font:inherit}
+    .container{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,8,11,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;flex-direction:column;align-items:center;line-height:1;color:var(--gold);min-width:185px}
+    .brand svg{width:150px;height:38px;display:block}
+    .brand strong{font-family:Georgia,serif;letter-spacing:4px;font-size:25px}
+    .brand small{letter-spacing:5px;font-size:10px;margin-top:5px}
+    nav{display:flex;align-items:center;gap:23px;font-size:14px;color:#e7e2d8}
+    nav a:hover,.active{color:var(--gold)}
+    .nav-actions{display:flex;gap:10px;align-items:center}
+    .lang,.menu-btn{background:transparent;color:var(--gold);border:1px solid var(--line);border-radius:30px;padding:8px 14px;cursor:pointer}
+    .menu-btn{display:none}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--gold2),#bd8530);color:#17120a;padding:13px 23px;border-radius:30px;font-weight:bold;border:0;cursor:pointer;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn-outline{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+    .hero{min-height:590px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,6,9,.1),rgba(5,6,9,.92)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--bg))}
+    .hero-content{position:relative;z-index:1;max-width:590px;padding:80px 0}
+    .eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;text-transform:uppercase}
+    h1{font-size:clamp(35px,5vw,62px);line-height:1.25;margin:12px 0}
+    h1 span,.gold{color:var(--gold2)}
+    .hero p{color:#e0ddd7;font-size:18px;max-width:520px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    section{padding:76px 0}
+    .section-head{text-align:center;margin:0 auto 35px}
+    .section-head .eyebrow{margin-bottom:5px}
+    h2{font-size:clamp(27px,3vw,38px);margin:0 0 8px}
+    .section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:-35px;position:relative;z-index:3}
+    .service{background:linear-gradient(145deg,#17191e,#0c0d11);border:1px solid var(--line);border-radius:15px;padding:21px 10px;text-align:center;min-height:135px;transition:.25s}
+    .service:hover{transform:translateY(-5px);border-color:var(--gold)}
+    .service .ico{font-size:29px;color:var(--gold);display:block;margin-bottom:8px}
+    .service b{display:block;font-size:14px}.service small{color:var(--muted);font-size:11px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-img{height:390px;border-radius:20px;border:1px solid var(--line);background:url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:18px 18px 0 rgba(215,166,78,.08)}
+    .about-copy p{color:#d0cbc1}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+    .feature{background:#111318;border:1px solid var(--line);padding:15px;border-radius:12px;text-align:center;color:var(--gold2)}
+    .feature span{display:block;color:var(--white);font-size:13px;margin-top:5px}
+    .fleet{background:linear-gradient(180deg,#0b0c10,#111318,#08090c)}
+    .cars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .car{background:#111318;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    .car img{width:100%;height:170px;object-fit:cover;display:block}
+    .car div{padding:15px;text-align:center}.car p{margin:3px;color:var(--muted);font-size:13px}
+    .destinations{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .destination{min-height:190px;border-radius:16px;border:1px solid var(--line);padding:20px;display:flex;align-items:end;background-size:cover;background-position:center;overflow:hidden;position:relative}
+    .destination:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+    .destination div{position:relative}.destination h3{margin:0;color:var(--gold2)}
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .review{background:linear-gradient(145deg,#17191e,#0d0e12);border:1px solid var(--line);border-radius:15px;padding:22px}
+    .stars{color:var(--gold);letter-spacing:3px;font-size:19px}
+    .review p{color:#d8d2c8}.review small{color:var(--gold2)}
+    .review-note{text-align:center;color:var(--muted);font-size:12px;margin-top:15px}
+    .booking{background:linear-gradient(120deg,rgba(8,9,12,.92),rgba(8,9,12,.88)),url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1800&q=85') center/cover;border:1px solid var(--line);border-radius:22px;padding:35px}
+    .booking-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    label{display:block;color:var(--gold2);font-size:13px;margin-bottom:5px}
+    input,select,textarea{width:100%;background:#101217;color:white;border:1px solid #39332a;border-radius:9px;padding:12px;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+    .booking .btn{margin-top:17px;width:100%}
+    .contact-strip{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:#111318;border:1px solid var(--line);padding:22px 26px;border-radius:16px;margin-top:30px}
+    .contact-item{display:flex;align-items:center;gap:12px}.contact-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#173b27;color:#7cf0a5;font-size:22px}
+    footer{border-top:1px solid var(--line);padding:35px 0 20px;background:#06070a}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    .copyright{text-align:center;color:#817d75;font-size:12px;margin-top:25px}
+    .floating-wa{position:fixed;bottom:20px;left:20px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-size:27px;box-shadow:0 8px 25px #0008}
+    [dir="ltr"] body{text-align:left}
+    [dir="ltr"] .hero-content{margin-left:auto;margin-right:0}
+    [dir="ltr"] .floating-wa{left:auto;right:20px}
+    @media(max-width:900px){nav{gap:12px;font-size:12px}.services{grid-template-columns:repeat(3,1fr)}.cars{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.nav{height:70px}.brand{min-width:145px}.brand svg{width:120px}.brand strong{font-size:20px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#090a0d;padding:18px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu-btn{display:block}.nav-actions .btn{display:none}.hero{min-height:550px;background-position:38% center}.hero-content{padding:70px 0}.hero p{font-size:15px}.services{grid-template-columns:repeat(2,1fr);margin-top:-20px}.about{grid-template-columns:1fr}.about-img{height:260px;order:2}.features{grid-template-columns:1fr 1fr}.destinations,.reviews{grid-template-columns:1fr}.booking-grid{grid-template-columns:1fr}.contact-strip{align-items:flex-start;flex-direction:column}.cars{gap:10px}.car img{height:125px}section{padding:55px 0}}
+  </style>
 </head>
 <body>
 <header>
- <a class="brand" href="#home" aria-label="Makady Limousine home">
-  <img src="logo.png" alt="شعار Makady Limousine">
-  <span>MAKADY LIMOUSINE</span>
- </a>
- <nav>
-  <a href="#about">عن الشركة</a>
-  <a href="#services">خدماتنا</a>
-  <a href="#gallery">السيارات</a>
-  <a href="#contact">اتصل بنا</a>
- </nav>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Makady Limousine">
+      <svg viewBox="0 0 220 55" fill="none" aria-hidden="true"><path d="M12 34 Q50 3 105 13 Q143 16 178 34 Q139 25 104 27 Q54 26 12 34Z" stroke="#D7A64E" stroke-width="3"/><path d="M35 35 Q65 18 102 22 Q140 23 165 35" stroke="#D7A64E" stroke-width="2"/><path d="M24 38 H187" stroke="#D7A64E" stroke-width="2"/></svg>
+      <strong>MAKADY</strong><small>LIMOUSINE</small>
+    </a>
+    <nav id="nav">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+      <a href="#fleet" data-ar="أسطول السيارات" data-en="Our Fleet">أسطول السيارات</a>
+      <a href="#about" data-ar="عن الشركة" data-en="About Us">عن الشركة</a>
+      <a href="#reviews" data-ar="تقييمات العملاء" data-en="Reviews">تقييمات العملاء</a>
+      <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+    </nav>
+    <div class="nav-actions"><button class="lang" id="langBtn">AR | EN</button><a class="btn" href="#booking" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a><button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button></div>
+  </div>
 </header>
 
 <main>
-<div class="hero" id="home">
- <div class="hero-content">
-  <h1>رحلتك تبدأ بالفخامة</h1>
-  <p>مكادي ليموزين.. راحتك ورفاهيتك في كل مشوار. خدمات نقل خاص ورحلات بتجربة تليق بك.</p>
-  <a class="btn" href="https://wa.me/201005672385">احجز رحلتك الآن</a>
- </div>
+<section class="hero" id="home">
+  <div class="container"><div class="hero-content">
+    <div class="eyebrow">MAKADY LIMOUSINE · EST. 2024</div>
+    <h1 data-ar="رحلتك تبدأ <span>بالفخامة</span>" data-en="Your journey begins <span>with luxury</span>">رحلتك تبدأ <span>بالفخامة</span></h1>
+    <h2 class="gold" style="font-family:Georgia,serif;font-size:27px">Makady Limousine</h2>
+    <p data-ar="استمتع بتجربة نقل فاخرة مع سائقين محترفين وسيارات نظيفة ومجهزة بعناية. راحتك والتزامنا بالمواعيد أولويتنا." data-en="Enjoy premium transportation with professional chauffeurs and spotless, carefully prepared vehicles. Your comfort and punctuality are our priority.">استمتع بتجربة نقل فاخرة مع سائقين محترفين وسيارات نظيفة ومجهزة بعناية. راحتك والتزامنا بالمواعيد أولويتنا.</p>
+    <div class="actions"><a class="btn" href="#booking" data-ar="احجز رحلتك الآن" data-en="Book Your Ride">احجز رحلتك الآن</a><a class="btn btn-outline" href="#services" data-ar="اكتشف خدماتنا" data-en="Explore Services">اكتشف خدماتنا</a></div>
+  </div></div>
+</section>
+
+<div class="container services" id="services">
+  <a class="service" href="#booking"><span class="ico">✈</span><b data-ar="استقبال المطارات" data-en="Airport Transfers">استقبال المطارات</b><small>Airport Transfers</small></a>
+  <a class="service" href="#booking"><span class="ico">⌖</span><b data-ar="بين المحافظات" data-en="Intercity Travel">بين المحافظات</b><small>Intercity Travel</small></a>
+  <a class="service" href="#booking"><span class="ico">♧</span><b data-ar="الساحل الشمالي" data-en="North Coast">الساحل الشمالي</b><small>North Coast</small></a>
+  <a class="service" href="#booking"><span class="ico">☼</span><b data-ar="الغردقة" data-en="Hurghada">الغردقة</b><small>Hurghada</small></a>
+  <a class="service" href="#booking"><span class="ico">♢</span><b data-ar="شرم الشيخ" data-en="Sharm El Sheikh">شرم الشيخ</b><small>Sharm El Sheikh</small></a>
+  <a class="service" href="#booking"><span class="ico">♛</span><b data-ar="رحلات VIP" data-en="VIP Trips">رحلات VIP</b><small>VIP Trips</small></a>
 </div>
 
-<section id="about">
- <h2 class="section-title">من نحن</h2>
- <p class="about">مكادي ليموزين لخدمات النقل الخاص والليموزين والرحلات. نحرص على تقديم تجربة تنقل مريحة والاهتمام بتفاصيل رحلتك من بداية الحجز وحتى الوصول إلى وجهتك.</p>
-</section>
+<section id="about"><div class="container about">
+  <div class="about-img" role="img" aria-label="Luxury vehicle"></div>
+  <div class="about-copy">
+    <div class="eyebrow">ABOUT MAKADY LIMOUSINE</div><h2 data-ar="عن <span class='gold'>Makady Limousine</span>" data-en="About <span class='gold'>Makady Limousine</span>">عن <span class="gold">Makady Limousine</span></h2>
+    <h3 class="gold" data-ar="رحلتك... أولويتنا" data-en="Your Journey, Our Priority">رحلتك... أولويتنا</h3>
+    <p data-ar="تأسست شركة Makady Limousine عام 2024 لتقديم تجربة مميزة في عالم النقل الفاخر والليموزين في مصر. نحرص على توفير سائقين محترفين، وسيارات نظيفة ومجهزة بعناية، مع الالتزام بالمواعيد والاهتمام بكل تفاصيل رحلتك. من مشاوير المطار إلى الرحلات السياحية ورحلات VIP، راحتك هي أولويتنا." data-en="Founded in 2024, Makady Limousine delivers a premium chauffeur and limousine experience across Egypt. We focus on professional drivers, clean and carefully prepared vehicles, punctual service and attention to every journey detail—from airport transfers to sightseeing and VIP trips.">تأسست شركة Makady Limousine عام 2024 لتقديم تجربة مميزة في عالم النقل الفاخر والليموزين في مصر. نحرص على توفير سائقين محترفين، وسيارات نظيفة ومجهزة بعناية، مع الالتزام بالمواعيد والاهتمام بكل تفاصيل رحلتك. من مشاوير المطار إلى الرحلات السياحية ورحلات VIP، راحتك هي أولويتنا.</p>
+    <div class="features"><div class="feature">◷<span data-ar="التزام بالمواعيد" data-en="Punctual Service">التزام بالمواعيد</span></div><div class="feature">♙<span data-ar="سائقون محترفون" data-en="Professional Drivers">سائقون محترفون</span></div><div class="feature">✦<span data-ar="سيارات نظيفة" data-en="Clean Vehicles">سيارات نظيفة</span></div></div>
+  </div>
+</div></section>
 
-<section id="services">
- <h2 class="section-title">خدماتنا</h2>
- <div class="services">
-  <div class="service"><span>✈️</span><h3>توصيل المطارات</h3><p>تنقلات من وإلى المطارات بالحجز المسبق.</p></div>
-  <div class="service"><span>🚘</span><h3>ليموزين خاص</h3><p>خدمات نقل خاص تناسب احتياجاتك.</p></div>
-  <div class="service"><span>🧳</span><h3>الرحلات والسفر</h3><p>رحلات وانتقالات بين المدن.</p></div>
-  <div class="service"><span>💼</span><h3>تنقلات الأعمال</h3><p>خدمات نقل للأفراد ورجال الأعمال والشركات.</p></div>
- </div>
-</section>
+<section class="fleet" id="fleet"><div class="container">
+  <div class="section-head"><div class="eyebrow">OUR PREMIUM FLEET</div><h2 data-ar="أسطولنا الفاخر" data-en="Our Premium Fleet">أسطولنا الفاخر</h2><p data-ar="سيارات متنوعة لتلبية احتياجات رحلتك" data-en="A selection of vehicles for your journey">سيارات متنوعة لتلبية احتياجات رحلتك</p></div>
+  <div class="cars">
+    <article class="car"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80" alt="Luxury sedan"><div><b>Luxury Sedan</b><p data-ar="سيارات سيدان فاخرة" data-en="Premium comfort">سيارات سيدان فاخرة</p></div></article>
+    <article class="car"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Luxury SUV"><div><b>Luxury SUV</b><p data-ar="سيارات SUV واسعة" data-en="Space and comfort">سيارات SUV واسعة</p></div></article>
+    <article class="car"><img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=800&q=80" alt="Luxury van"><div><b>Luxury Van</b><p data-ar="مناسبة للعائلات والمجموعات" data-en="For groups and families">مناسبة للعائلات والمجموعات</p></div></article>
+    <article class="car"><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" alt="Limousine"><div><b>Limousine</b><p data-ar="رحلات ومناسبات خاصة" data-en="Special occasions">رحلات ومناسبات خاصة</p></div></article>
+  </div>
+</div></section>
 
-<section id="gallery">
- <h2 class="section-title">السيارات</h2>
- <div class="gallery">
-  <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80" alt="سيارة فاخرة - صورة توضيحية">
-  <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" alt="سيارة حديثة - صورة توضيحية">
-  <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=700&q=80" alt="سيارة - صورة توضيحية">
- </div>
- <p style="text-align:center;color:#aeb8c4;margin-top:12px;font-size:13px">الصور المعروضة توضيحية، ويمكن استبدالها بصور أسطول الشركة.</p>
-</section>
+<section><div class="container">
+  <div class="section-head"><div class="eyebrow">DESTINATIONS</div><h2 data-ar="وجهاتك المفضلة" data-en="Explore Egypt">وجهاتك المفضلة</h2><p data-ar="نوصلّك براحة وخصوصية إلى أهم الوجهات" data-en="Travel in comfort to Egypt's popular destinations">نوصلّك براحة وخصوصية إلى أهم الوجهات</p></div>
+  <div class="destinations">
+    <div class="destination" style="background-image:url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80')"><div><h3 data-ar="الساحل الشمالي" data-en="North Coast">الساحل الشمالي</h3><span>North Coast</span></div></div>
+    <div class="destination" style="background-image:url('https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=900&q=80')"><div><h3 data-ar="الغردقة" data-en="Hurghada">الغردقة</h3><span>Hurghada</span></div></div>
+    <div class="destination" style="background-image:url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=900&q=80')"><div><h3 data-ar="شرم الشيخ" data-en="Sharm El Sheikh">شرم الشيخ</h3><span>Sharm El Sheikh</span></div></div>
+  </div>
+</div></section>
 
-<section>
- <div class="facebook">
-  <h3>تابع مكادي ليموزين على فيسبوك</h3>
-  <p>تابع صفحتنا للتعرف على خدماتنا وآخر أخبارنا، وتواصل معنا للاستفسار والحجز.</p>
-  <a class="btn" href="https://www.facebook.com/share/1AJX39GfWs/" target="_blank" rel="noopener">زيارة صفحة Facebook</a>
- </div>
-</section>
+<section id="reviews" style="background:#0d0e12"><div class="container">
+  <div class="section-head"><div class="eyebrow">CUSTOMER REVIEWS</div><h2 data-ar="تقييمات العملاء" data-en="Customer Reviews">تقييمات العملاء</h2><p data-ar="رأيك يهمنا ويساعدنا نطوّر خدماتنا" data-en="Your feedback helps us improve">رأيك يهمنا ويساعدنا نطوّر خدماتنا</p></div>
+  <div class="reviews">
+    <article class="review"><div class="stars">★★★★★</div><p data-ar="شاركنا تجربتك مع Makady Limousine. سيتم عرض تقييمات العملاء الحقيقية هنا بعد إرسالها." data-en="Share your experience with Makady Limousine. Verified customer feedback will appear here once submitted.">شاركنا تجربتك مع Makady Limousine. سيتم عرض تقييمات العملاء الحقيقية هنا بعد إرسالها.</p><small data-ar="مساحة لتقييم عميل حقيقي" data-en="Customer review placeholder">مساحة لتقييم عميل حقيقي</small></article>
+    <article class="review"><div class="stars">★★★★★</div><p data-ar="نرحب بتقييمك لخدمة السائقين والسيارات والالتزام بالمواعيد." data-en="We welcome your feedback on our drivers, vehicles and punctuality.">نرحب بتقييمك لخدمة السائقين والسيارات والالتزام بالمواعيد.</p><small data-ar="شاركنا رأيك" data-en="Share your feedback">شاركنا رأيك</small></article>
+    <article class="review"><div class="stars">★★★★★</div><p data-ar="هدفنا تقديم رحلة مريحة وآمنة في كل مرة." data-en="Our goal is to make every journey comfortable and safe.">هدفنا تقديم رحلة مريحة وآمنة في كل مرة.</p><small>Makady Limousine</small></article>
+  </div>
+  <div class="review-note" data-ar="ملاحظة: هذه مساحات تصميمية وليست تقييمات منشورة أو متوسط تقييم فعلي." data-en="Note: These are design placeholders, not published customer reviews or an actual rating average.">ملاحظة: هذه مساحات تصميمية وليست تقييمات منشورة أو متوسط تقييم فعلي.</div>
+</div></section>
 
-<section id="contact" class="contact">
- <h2 class="section-title">احجز رحلتك الآن</h2>
- <p>يسعدنا استقبال استفساراتك وتنسيق رحلتك القادمة.</p>
- <p>01005672385</p>
- <div class="actions">
-  <a class="btn" href="tel:01005672385">اتصل بنا</a>
-  <a class="btn" href="https://wa.me/201005672385">واتساب</a>
-  <a class="btn" href="https://www.facebook.com/share/1AJX39GfWs/" target="_blank" rel="noopener">فيسبوك</a>
- </div>
-</section>
+<section id="booking"><div class="container">
+  <div class="section-head"><div class="eyebrow">BOOK YOUR RIDE</div><h2 data-ar="احجز رحلتك بسهولة" data-en="Book Your Ride">احجز رحلتك بسهولة</h2><p data-ar="املأ البيانات وسنجهز رسالة الحجز على واتساب" data-en="Fill in your trip details and send your booking via WhatsApp">املأ البيانات وسنجهز رسالة الحجز على واتساب</p></div>
+  <form class="booking" id="bookingForm">
+    <div class="booking-grid">
+      <div><label for="customer" data-ar="الاسم" data-en="Name">الاسم</label><input id="customer" required placeholder="اسمك"></div>
+      <div><label for="phone" data-ar="رقم الهاتف" data-en="Phone number">رقم الهاتف</label><input id="phone" required type="tel" placeholder="رقم للتواصل"></div>
+      <div><label for="pickup" data-ar="مكان الاستلام" data-en="Pickup location">مكان الاستلام</label><input id="pickup" required placeholder="المطار / الفندق / العنوان"></div>
+      <div><label for="dropoff" data-ar="الوجهة" data-en="Destination">الوجهة</label><input id="dropoff" required placeholder="إلى أين؟"></div>
+      <div><label for="date" data-ar="تاريخ الرحلة" data-en="Travel date">تاريخ الرحلة</label><input id="date" type="date" required></div>
+      <div><label for="service" data-ar="نوع الخدمة" data-en="Service type">نوع الخدمة</label><select id="service"><option>Airport Transfer</option><option>Intercity Travel</option><option>North Coast</option><option>Hurghada</option><option>Sharm El Sheikh</option><option>VIP Trip</option></select></div>
+    </div>
+    <button class="btn" type="submit" data-ar="إرسال طلب الحجز عبر واتساب" data-en="Send Booking Request via WhatsApp">إرسال طلب الحجز عبر واتساب</button>
+  </form>
+  <div class="contact-strip" id="contact">
+    <div><div class="eyebrow">CONTACT US</div><h3 style="margin:4px 0" data-ar="جاهزون لخدمتك" data-en="We are ready to help">جاهزون لخدمتك</h3></div>
+    <a class="contact-item" href="https://wa.me/201005672385" target="_blank" rel="noopener"><span class="contact-icon">☏</span><span><b>01005672385</b><br><small data-ar="تواصل معنا على واتساب" data-en="Chat on WhatsApp">تواصل معنا على واتساب</small></span></a>
+    <a class="contact-item" href="https://www.facebook.com/profile.php?id=61595325106208" target="_blank" rel="noopener"><span class="contact-icon" style="background:#183b75;color:white">f</span><span><b>Facebook</b><br><small>Makady Limousine</small></span></a>
+  </div>
+</div></section>
 </main>
 
-<footer>
- <img src="logo.png" alt="شعار مكادي ليموزين">
- <strong>MAKADY LIMOUSINE</strong>
- <p>جميع الحقوق محفوظة © 2026</p>
-</footer>
+<footer><div class="container">
+  <div class="footer-row">
+    <a class="brand" href="#home"><svg viewBox="0 0 220 55" fill="none"><path d="M12 34 Q50 3 105 13 Q143 16 178 34 Q139 25 104 27 Q54 26 12 34Z" stroke="#D7A64E" stroke-width="3"/><path d="M35 35 Q65 18 102 22 Q140 23 165 35" stroke="#D7A64E" stroke-width="2"/><path d="M24 38 H187" stroke="#D7A64E" stroke-width="2"/></svg><strong>MAKADY</strong><small>LIMOUSINE</small></a>
+    <div class="footer-links"><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a><a href="#fleet" data-ar="أسطولنا" data-en="Our Fleet">أسطولنا</a><a href="#reviews" data-ar="التقييمات" data-en="Reviews">التقييمات</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></div>
+  </div>
+  <div class="copyright">© 2024 Makady Limousine. All Rights Reserved.</div>
+</div></footer>
+<a class="floating-wa" href="https://wa.me/201005672385" target="_blank" rel="noopener" aria-label="WhatsApp">☏</a>
+
+<script>
+  const phoneNumber = "201005672385";
+  let currentLang = "ar";
+  const langBtn = document.getElementById("langBtn");
+  function setLanguage(lang){
+    currentLang=lang;
+    document.documentElement.lang=lang;
+    document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+    document.querySelectorAll("[data-ar][data-en]").forEach(el=>{
+      el.innerHTML=el.dataset[lang];
+    });
+    document.querySelectorAll("input[placeholder]").forEach(el=>{
+      if(lang==="en"){
+        const map={"اسمك":"Your name","رقم للتواصل":"Contact number","المطار / الفندق / العنوان":"Airport / hotel / address","إلى أين؟":"Where to?"};
+        if(map[el.placeholder]) el.placeholder=map[el.placeholder];
+      }
+    });
+    langBtn.textContent=lang==="ar"?"AR | EN":"EN | AR";
+  }
+  langBtn.addEventListener("click",()=>setLanguage(currentLang==="ar"?"en":"ar"));
+  document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+  document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
+  document.getElementById("bookingForm").addEventListener("submit",e=>{
+    e.preventDefault();
+    const name=document.getElementById("customer").value.trim();
+    const phone=document.getElementById("phone").value.trim();
+    const pickup=document.getElementById("pickup").value.trim();
+    const dropoff=document.getElementById("dropoff").value.trim();
+    const date=document.getElementById("date").value;
+    const service=document.getElementById("service").value;
+    const message=currentLang==="ar"
+      ? `طلب حجز جديد - Makady Limousine\nالاسم: ${name}\nرقم الهاتف: ${phone}\nمكان الاستلام: ${pickup}\nالوجهة: ${dropoff}\nتاريخ الرحلة: ${date}\nنوع الخدمة: ${service}`
+      : `New booking request - Makady Limousine\nName: ${name}\nPhone: ${phone}\nPickup: ${pickup}\nDestination: ${dropoff}\nTravel date: ${date}\nService: ${service}`;
+    window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`,"_blank","noopener");
+  });
+</script>
 </body>
 </html>
